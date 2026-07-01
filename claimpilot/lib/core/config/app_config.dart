@@ -5,7 +5,7 @@ class AppConfig {
   /// Can be overridden during compilation via `--dart-define=API_BASE_URL=...`.
   static const String baseUrl = String.fromEnvironment(
     'API_BASE_URL',
-    defaultValue: 'https://claimpilot-3qo1.onrender.com',
+    defaultValue: 'https://claimpilot-1.onrender.com',
   );
 
   /// Application name.
